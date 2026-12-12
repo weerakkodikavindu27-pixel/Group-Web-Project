@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  background: #fff;
+}
+
+.menu li {
+  padding: 20px;
+  cursor: pointer;
+  position: relative;
+}
+
+.submenu,
+.sub-submenu {
+  display: none;
+  position: absolute;
+  background: white;
+  list-style: none;
+  width: 250px;
+}
+
+.submenu {
+  top: 100%;
+  left: 0;
+}
+
+.sub-submenu {
+  top: 0;
+  left: 100%;
+  width: 350px;
+}
+
+.dropdown:hover > .submenu {
+  display: block;
+}
+
+.sub-dropdown:hover > .sub-submenu {
+  display: block;
+}
+
+.submenu li:hover,
+.sub-submenu li:hover {
+  background: #eee;
+  color: steelblue;
+}
