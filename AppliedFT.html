@@ -1,6 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 100%;
+        }
+
+        .header {
+            background: #1a1f27;
+            padding: 15px 30px;
+        }
+
+        /* Main Navigation */
+
+        .home {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .home a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 16px;
+        }
+
+        .home a:hover {
+            background: steelblue;
+            border-radius: 5px;
+        }
+
+        /* Faculty Dropdown */
+
+        .dropdown {
+            position: relative;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: white;
+            width: 320px;
+            list-style: none;
+            z-index: 1000;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .submenu li a {
+            color: #172c50;
+            padding: 14px 15px;
+            display: block;
+        }
+
+        .submenu li a:hover {
+            background: #eee;
+            color: steelblue;
+            border-radius: 0;
+        }
+
+        .dropdown:hover .submenu {
+            display: block;
+        }
+
+        /* Search Box */
+
+        #search {
+            margin-left: auto;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Uwa Wellassa University</title>
@@ -13,26 +99,58 @@
         </div> -->
         <div class="welcome">
             <h1>Faculty OF Applied Sciences </h1>
-        </div>
-    </div>
-
-    <div class="container">
+            <div class="container">
         <div class="header">
             <div class="pages">
+
                 <header>
-                    <nav class="home" >
-                            <a href="index.html">Home </a>
-                            <a href="facult.html">faculty </a>
-                            <a href="guiandhos.html">Guidelines &amp; Hostels </a>
-                            <a href="clubandsport.html">Clubs &amp; Sports </a>
-                            <a href="about.html">About Us </a>
-                            <input type="text" id="search" placeholder="Search here...">
+                    <nav class="home">
+
+                        <a href="index.html">Home</a>
+
+                        <div class="dropdown">
+                            <a href="facult.html">Faculty ▼</a>
+
+                            <ul class="submenu">
+
+                                <li>
+                                    <a href="AppliedFT.html">Faculty of Applied Sciences</a>
+                                </li>
+
+                                <li>
+                                    <a href="managment.html">Faculty of Management</a>
+                                </li>
+
+                                <li>
+                                    <a href="agri.html">Faculty of Animal Science &amp; Export Agriculture</a>
+                                </li>
+
+                                <li>
+                                    <a href="tech.html">Faculty of Technological Studies</a>
+                                </li>
+
+                                <li>
+                                    <a href="medicine.html">Faculty of Medicine</a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <a href="guiandhos.html">Guidelines &amp; Hostels</a>
+
+                        <a href="clubandsport.html">Clubs &amp; Sports</a>
+
+                        <a href="about.html">About Us</a>
+
+                        <input type="text" id="search"
+                        placeholder="Search here...">
+
                     </nav>
                 </header>
+
             </div>
         </div>
     </div>
-    <hr>
     <!--IIT-->
      <div class="iit">
         <div class="intro">
@@ -43,6 +161,7 @@
             capable of adding value to industrial and business processes and to enhance <br>knowledge in information technology applications 
             in industry contributing towards greater economic development.</p>
     </div>
+    <hr>
     <!--IIT couse tika-->
     <div class="subjet">
         <div class="iit">
@@ -446,164 +565,244 @@
                 </tr>
             </table>
         </div>
-    </div>
-    <hr>
-       <div class="subjet">
-        <div class="cst">
-            <h3>Second Year (200 Level)</h3>
-            
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 241-3</td>
-                    <td>System Analysis and Design</td>
-                    <td>CST 262-2</td>
-                    <td>Operating Systems Concepts and Compiler Designs</td>
-                </tr>
-                <tr>
-                    <td>CST232-2</td>
-                    <td>Data Communication and Networking</td>
-                    <td>CST 243-3</td>
-                    <td>Rapid Application Development</td>
-                </tr>
-                <tr>
-                    <td>CST 242-3</td>
-                    <td>Software Engineering</td>
-                    <td>IIT 271-2</td>
-                    <td>Project - I</td>
-                </tr>
-                <tr>
-                    <td>ESD 221-2</td>
-                    <td>English Language Level - III</td>
-                    <td>IIT233-2</td>
-                    <td>Management Accountancy</td>
+  
 
-                </tr>
-                <tr>
-                    <td>BGE 211-2</td>
-                    <td>Aesthetic Studies</td>
-                    <td>IIT 211-2</td>
-                    <td>Operational Research</td>
-                </tr>
-                <tr>
-                    <td>IIT 241-2</td>
-                    <td>Entrepreneurship</td>
-                    <td>CST 226-2</td>
-                    <td>Web Application Development</td>
-                </tr>
-                <tr>
-                    <td>ESD 12-2</td>
-                    <td>English Language Level - I</td>
-                    <td>ESD 122-2</td>
-                    <td>English Language Level - II</td>
-                </tr>
-                <tr>
-                    <td>CST 213-2</td>
-                    <td>	Discrete Mathematics</td>
-                    <td>IIT 223-2</td>
-                    <td>Information Technology Project Management</td>
-            </table>
-        </div>
-    </div>
-    <hr>
-    <div class="subjet">
-        <div class="cst">
-            <h3>Third Year (300 Level)</h3>
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 328-2</td>
-                    <td>Advanced Programming Techniques</td>
-                    <td>CST 347-2</td>
-                    <td>Software Architecture & Design Patterns</td>
-                </tr>
-                <tr>
-                    <td>CST 371-2</td>
-                    <td>Human Computer Interaction</td>
-                    <td>CST 363-2</td>
-                    <td>Computer Systems Architecture</td>
-                </tr>
-                <tr>
-                    <td>CST 372-3</td>
-                    <td>Intelligent Systems</td>
-                    <td>CST 394-2</td>
-                    <td>Project - II</td>
-                </tr>
-                <tr>
-                    <td>CST 327-2</td>
-                    <td>Advanced Database Management Systems</td>
-                    <td>CST 346-2</td>
-                    <td>Software Quality Assurance</td>
 
-                </tr>
-                <tr>
-                    <td>CST 381-2</td>
-                    <td>Computer Graphics</td>
-                    <td>CST 382-3</td>
-                    <td>Digital Image Processing</td>
-                </tr>
-                <tr>
-                    <td>CST 333-2</td>
-                    <td>Data and Network Security</td>
-                    <td>CST 364-2</td>
-                    <td>Systems Level Programming</td>
-                </tr>
-                <tr>
-                    <td>SCT 384-2</td>
-                    <td>Embedded Systems</td>
-                    <td>CST 395-2</td>
-                    <td>Research Methodology and Scientific Writing</td>
-                </tr>
-                <tr>
-                    <td>CST 344-2</td>
-                    <td>Management Information Systems</td>
-                    <td>CST 396-1</td>
-                    <td>Emerging Technologies in Computer Science and Informatics </td>
-                </tr>
-                <tr>
-                    <td>CST 345-2</td>
-                    <td>TMobile Application Development</td>
-                    <td>CST 334-2</td>
-                    <td>Mobile Computing</td>
-                </tr>
-                <tr>
-                    <td>ESD 311-1</td>
-                    <td>ECommunication Skills - II</td>
-                    <td>CST 351-2</td>
-                    <td>Parallel and Distributed Coumputing</td>
-                </tr>
-                <tr>
-                    <td>CST 315-2</td>
-                    <td>Mathematics For Computing</td>
-                    
-                </tr>
-            </table>
-        </div>
+<div class="subjet">
+    <div class="cst">
+        <h3>First Year (100 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>CST 102-2</td>
+                <td>Introduction to Computer Science</td>
+                <td>CST 123-3</td>
+                <td>Database Management Systems</td>
+            </tr>
+            <tr>
+                <td>CST 101-2</td>
+                <td>Fundamentals of Electronics</td>
+                <td>CST 161-3</td>
+                <td>Microcomputer Architecture and Logic Design</td>
+            </tr>
+            <tr>
+                <td>CST 121-3</td>
+                <td>Structured Programming</td>
+                <td>CST 124-2</td>
+                <td>Object Oriented Programming</td>
+            </tr>
+            <tr>
+                <td>CST 111-2</td>
+                <td>Essential Mathematics</td>
+                <td>CST 112-2</td>
+                <td>Calculus</td>
+            </tr>
+            <tr>
+                <td>ESD 121-2</td>
+                <td>English Language Level - I</td>
+                <td>ESD 111-1</td>
+                <td>Communication Skills - I</td>
+            </tr>
+            <tr>
+                <td>CST 122-2</td>
+                <td>Web Programming</td>
+                <td>ESD 141-2</td>
+                <td>Quantitative Reasoning</td>
+            </tr>
+            <tr>
+                <td>CST 131-2</td>
+                <td>Fundamentals of Computer Networks</td>
+                <td>ESD 122-2</td>
+                <td>English Language Level - II</td>
+            </tr>
+            <tr>
+                <td>ESD 151-1/ESD 161-1</td>
+                <td>Sinhala Language - I / Tamil Language - I</td>
+                <td>ESD 152-1</td>
+                <td>Sinhala Language - II</td>
+            </tr>
+            <tr>
+                <td>BGE 121-2</td>
+                <td>Ethics and Law basics</td>
+                <td>ESD 162-1</td>
+                <td>Tamil Language - II</td>
+            </tr>
+        </table>
     </div>
-    <hr>
-    <div class="subjet">
+</div>
+<hr>
+
+<div class="subjet">
+    <div class="cst">
+        <h3>Second Year (200 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>CST 241-3</td>
+                <td>System Analysis and Design</td>
+                <td>CST 225-3</td>
+                <td>Data Structures and Analysis of Algorithm</td>
+            </tr>
+            <tr>
+                <td>CST 214-3</td>
+                <td>Statistical Methods - I</td>
+                <td>CST 262-2</td>
+                <td>Operating Systems Concepts and Compiler Designs</td>
+            </tr>
+            <tr>
+                <td>CST 232-2</td>
+                <td>Data Communication and Networking</td>
+                <td>CST 243-3</td>
+                <td>Rapid Application Development</td>
+            </tr>
+            <tr>
+                <td>CST 242-3</td>
+                <td>Software Engineering</td>
+                <td>CST 292-2</td>
+                <td>Project - I</td>
+            </tr>
+            <tr>
+                <td>ESD 221-2</td>
+                <td>English Language Level - III</td>
+                <td>CST 226-2</td>
+                <td>Web Application Development</td>
+            </tr>
+            <tr>
+                <td>BGE 211-2</td>
+                <td>Aesthetic Studies</td>
+                <td>IIT 223-2</td>
+                <td>Information Technology Project Management</td>
+            </tr>
+            <tr>
+                <td>CST 213-2</td>
+                <td>Discrete Mathematics</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>CST 291-2</td>
+                <td>Entrepreneurship</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
+
+<div class="subjet">
+    <div class="cst">
+        <h3>Third Year (300 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>CST 328-2</td>
+                <td>Advanced Programming Techniques</td>
+                <td>CST 347-2</td>
+                <td>Software Architecture & Design Patterns</td>
+            </tr>
+            <tr>
+                <td>CST 371-2</td>
+                <td>Human Computer Interaction</td>
+                <td>CST 363-2</td>
+                <td>Computer Systems Architecture</td>
+            </tr>
+            <tr>
+                <td>CST 372-3</td>
+                <td>Intelligent Systems</td>
+                <td>CST 394-2</td>
+                <td>Project - II</td>
+            </tr>
+            <tr>
+                <td>CST 327-2</td>
+                <td>Advanced Database Management Systems</td>
+                <td>CST 346-2</td>
+                <td>Software Quality Assurance</td>
+            </tr>
+            <tr>
+                <td>CST 381-2</td>
+                <td>Computer Graphics</td>
+                <td>CST 382-3</td>
+                <td>Digital Image Processing</td>
+            </tr>
+            <tr>
+                <td>CST 333-2</td>
+                <td>Data and Network Security</td>
+                <td>CST 364-2</td>
+                <td>Systems Level Programming</td>
+            </tr>
+            <tr>
+                <td>SCT 384-2</td>
+                <td>Embedded Systems</td>
+                <td>CST 395-2</td>
+                <td>Research Methodology and Scientific Writing</td>
+            </tr>
+            <tr>
+                <td>CST 344-2</td>
+                <td>Management Information Systems</td>
+                <td>CST 396-1</td>
+                <td>Emerging Technologies in Computer Science and Informatics</td>
+            </tr>
+            <tr>
+                <td>CST 345-2</td>
+                <td>Mobile Application Development</td>
+                <td>CST 334-2</td>
+                <td>Mobile Computing</td>
+            </tr>
+            <tr>
+                <td>CST 393-2</td>
+                <td>Principles of Management</td>
+                <td>CST 316-2</td>
+                <td>Statistical Method - II</td>
+            </tr>
+            <tr>
+                <td>ESD 311-1</td>
+                <td>Communication Skills - II</td>
+                <td>CST 351-2</td>
+                <td>Parallel and Distributed Computing</td>
+            </tr>
+            <tr>
+                <td>CST 315-2</td>
+                <td>Mathematics for Computing</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
+
+ <div class="subjet">
         <div class="cst">
-            
+            <h3>Forth Year(400 Level)</h3>
             <table>
-                <h3>Forth Year(400 Level)</h3>
                 <tr>
                     <th>First Semester</th>
                     <th>Second Semester</th>
@@ -624,7 +823,7 @@
                     <td>CST 497-2</td>
                     <td>Social, Ethical and Professional Issues in Computing</td>
                     <td>CST 499-6</td>
-                    <td>Research Projects</td>
+                    <td>Research Project</td>
                 </tr>
                 <tr>
                     <td>CST 429-2</td>
@@ -672,15 +871,18 @@
                 </tr>
                 <tr>
                     <td>IIT 449-2</td>
-                    <td>GIS For Business</td>
+                    <td>GIS for Business</td>
                 </tr>
                 <tr>
                     <td>CST 437-2</td>
-                    <td>Internet Of Things</td>
+                    <td>Internet of Things</td>
                 </tr>
             </table>
         </div>
     </div>
+
+
+
      <div class="sct">
         <div class="intro">
             <h2>Science and Technology Degree Programme</h2>
@@ -691,632 +893,690 @@
 
                       The dynamic curriculum of the degree programme comprises course units addressing industrial demand. The programme has been designed to produce graduates who can readily take up challenging positions in related industries as scientists, technologists and managers. A strong emphasis is placed on graduate entrepreneurship</p>
     </div>
-    <div class="subjet">
-        <div class="sct1">
-            <h3>First Year (100 Level)</h3>
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 102-2</td>
-                    <td>Introduction to Computer Science</td>
-                    <td>CST 123-3</td>
-                    <td>Database Management Systems</td>
-                </tr>
-                <tr>
-                    <td>CST 121-3</td>
-                    <td>Structured Programming</td>
-                    <td>CST 112-2</td>
-                    <td>Calculus</td>
-                </tr>
-                <tr>
-                    <td>IIT 121-3</td>
-                    <td>Principles Of Management</td>
-                    <td>CST 124-2</td>
-                    <td>Object Oriented Programming</td>
-                </tr>
-                <tr>
-                    <td>CST 111-2</td>
-                    <td>Essential Mathematics</td>
-                    <td>IIT 131-3</td>
-                    <td>Fundamentals of Economics</td>
-
-                </tr>
-                <tr>
-                    <td>CST 122-2</td>
-                    <td>Web Programming</td>
-                    <td>ESD 141-2</td>
-                    <td>Quantitative Reasoning</td>
-                </tr>
-                <tr>
-                    <td>CST 131-2</td>
-                    <td>Fundamentals of Computer Networks</td>
-                    <td>ESD 111-1</td>
-                    <td>Communication Skills - I</td>
-                </tr>
-                <tr>
-                    <td>ESD 12-2</td>
-                    <td>English Language Level - I</td>
-                    <td>ESD 122-2</td>
-                    <td>English Language Level - II</td>
-                </tr>
-                <tr>
-                    <td>ESD 151-1</td>
-                    <td>Sinhala Language - I</td>
-                    <td>ESD 152-1</td>
-                    <td>Sinhala Language - II </td>
-                </tr>
-                <tr>
-                    <td>ESD 161</td>
-                    <td>Tamil Language - I</td>
-                    <td>ESD 162-1</td>
-                    <td>Tamil Language - II</td>
-                </tr>
-                <tr>
-                    <td>BGE 121-2</td>
-                    <td>Ethics and Law basics</td>
-                </tr>
-            </table>
-        </div>
-    </div>
     <hr>
-       <div class="subjet">
-        <div class="sct1">
-            <h3>Second Year (200 Level)</h3>
-            
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 241-3</td>
-                    <td>System Analysis and Design</td>
-                    <td>CST 262-2</td>
-                    <td>Operating Systems Concepts and Compiler Designs</td>
-                </tr>
-                <tr>
-                    <td>CST232-2</td>
-                    <td>Data Communication and Networking</td>
-                    <td>CST 243-3</td>
-                    <td>Rapid Application Development</td>
-                </tr>
-                <tr>
-                    <td>CST 242-3</td>
-                    <td>Software Engineering</td>
-                    <td>IIT 271-2</td>
-                    <td>Project - I</td>
-                </tr>
-                <tr>
-                    <td>ESD 221-2</td>
-                    <td>English Language Level - III</td>
-                    <td>IIT233-2</td>
-                    <td>Management Accountancy</td>
+    
+<div class="subjet">
+    <div class="cst">
+        <h3>First Year (100 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>SCT 101-1</td>
+                <td>Essential Mathematics</td>
+                <td>SCT 102-2</td>
+                <td>Calculus</td>
+            </tr>
+            <tr>
+                <td>SCT 121-1</td>
+                <td>Introductory Biology</td>
+                <td>SCT 122-2</td>
+                <td>Cell Biology</td>
+            </tr>
+            <tr>
+                <td>SCT 131-2</td>
+                <td>General Chemistry</td>
+                <td>SCT 132-2</td>
+                <td>Inorganic Chemistry</td>
+            </tr>
+            <tr>
+                <td>SCT 141-1</td>
+                <td>Engineering Drawings</td>
+                <td>SCT 152-2</td>
+                <td>Properties of Matter</td>
+            </tr>
+            <tr>
+                <td>SCT 142-2</td>
+                <td>Engineering Workshop</td>
+                <td>SCT 161-1</td>
+                <td>Computer Programming</td>
+            </tr>
+            <tr>
+                <td>SCT 151-2</td>
+                <td>Mechanics, Waves, and Vibrations</td>
+                <td>ESD 111-1</td>
+                <td>Communication Skills</td>
+            </tr>
+            <tr>
+                <td>ESD 121-2</td>
+                <td>English Language Level - I</td>
+                <td>ESD 141-2</td>
+                <td>Quantitative Reasoning</td>
+            </tr>
+            <tr>
+                <td>ESD 103-2</td>
+                <td>Information Technology</td>
+                <td>ESD 122-2</td>
+                <td>English Language Level - II</td>
+            </tr>
+            <tr>
+                <td>ESD 151-1</td>
+                <td>(NGPA) Sinhala Language - I</td>
+                <td>ESD 152-1</td>
+                <td>(NGPA) Sinhala Language - II</td>
+            </tr>
+            <tr>
+                <td>ESD 161-1</td>
+                <td>(NGPA) Tamil Language - I</td>
+                <td>ESD 162-1</td>
+                <td>(NGPA) Tamil Language - II</td>
+            </tr>
+            <tr>
+                <td>BGE 121-2</td>
+                <td>Ethics and Law Basics</td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
 
-                </tr>
-                <tr>
-                    <td>BGE 211-2</td>
-                    <td>Aesthetic Studies</td>
-                    <td>IIT 211-2</td>
-                    <td>Operational Research</td>
-                </tr>
-                <tr>
-                    <td>IIT 241-2</td>
-                    <td>Entrepreneurship</td>
-                    <td>CST 226-2</td>
-                    <td>Web Application Development</td>
-                </tr>
-                <tr>
-                    <td>ESD 12-2</td>
-                    <td>English Language Level - I</td>
-                    <td>ESD 122-2</td>
-                    <td>English Language Level - II</td>
-                </tr>
-                <tr>
-                    <td>CST 213-2</td>
-                    <td>	Discrete Mathematics</td>
-                    <td>IIT 223-2</td>
-                    <td>Information Technology Project Management</td>
-            </table>
-        </div>
+<div class="subjet">
+    <div class="cst">
+        <h3>Second Year (200 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>SCT 201-1</td>
+                <td>Abstract Algebra</td>
+                <td>SCT 202-3</td>
+                <td>Differential Equations and Applications</td>
+            </tr>
+            <tr>
+                <td>SCT 211-2</td>
+                <td>Statistical Methods</td>
+                <td>SCT 212-1</td>
+                <td>Operational Research</td>
+            </tr>
+            <tr>
+                <td>SCT 221-1</td>
+                <td>Microbiology - I</td>
+                <td>SCT 223-3</td>
+                <td>Diversity of Life</td>
+            </tr>
+            <tr>
+                <td>SCT 222-2</td>
+                <td>Biochemistry</td>
+                <td>SCT 232-2</td>
+                <td>Organic Chemistry</td>
+            </tr>
+            <tr>
+                <td>SCT 231-2</td>
+                <td>Physical Chemistry</td>
+                <td>SCT 242-2</td>
+                <td>Engineering Thermodynamics</td>
+            </tr>
+            <tr>
+                <td>SCT 252-1</td>
+                <td>Optics</td>
+                <td>SCT 253-1</td>
+                <td>Basic Electronics</td>
+            </tr>
+            <tr>
+                <td>SCT 251-2</td>
+                <td>Electricity and Magnetism</td>
+                <td>SCT 241-2</td>
+                <td>Mechanics of Materials</td>
+            </tr>
+            <tr>
+                <td>SCT 261-1</td>
+                <td>Database Management Systems</td>
+                <td>BGE 213-1</td>
+                <td>History</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>BGE 214-1</td>
+                <td>Geography</td>
+            </tr>
+        </table>
     </div>
-    <hr>
-    <div class="subjet">
-        <div class="sct1">
-            <h3>Third Year (300 Level)</h3>
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 328-2</td>
-                    <td>Advanced Programming Techniques</td>
-                    <td>CST 347-2</td>
-                    <td>Software Architecture & Design Patterns</td>
-                </tr>
-                <tr>
-                    <td>CST 371-2</td>
-                    <td>Human Computer Interaction</td>
-                    <td>CST 363-2</td>
-                    <td>Computer Systems Architecture</td>
-                </tr>
-                <tr>
-                    <td>CST 372-3</td>
-                    <td>Intelligent Systems</td>
-                    <td>CST 394-2</td>
-                    <td>Project - II</td>
-                </tr>
-                <tr>
-                    <td>CST 327-2</td>
-                    <td>Advanced Database Management Systems</td>
-                    <td>CST 346-2</td>
-                    <td>Software Quality Assurance</td>
+</div>
+<div class="subjet">
+    <div class="cst">
+        <h3>Third Year (300 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>ESD 311-1</td>
+                <td>Communication Skills - II</td>
+                <td>SCT 351-1</td>
+                <td>Biomaterials and Applications</td>
+            </tr>
+            <tr>
+                <td>SCT 341-2</td>
+                <td>Materials Characterization Techniques - I</td>
+                <td>SCT 352-2</td>
+                <td>Ceramic Science and Technology</td>
+            </tr>
+            <tr>
+                <td>SCT 341-2</td>
+                <td>Chemistry for Materials Science</td>
+                <td>SCT 353-2</td>
+                <td>Computational Chemistry</td>
+            </tr>
+            <tr>
+                <td>SCT 342-2</td>
+                <td>Materials Chemistry</td>
+                <td>SCT 354-2</td>
+                <td>Functional Properties of Materials</td>
+            </tr>
+            <tr>
+                <td>SCT 343-2</td>
+                <td>Materials Physics</td>
+                <td>SCT 355-1</td>
+                <td>Glass Science and Technology</td>
+            </tr>
+            <tr>
+                <td>SCT 344-1</td>
+                <td>Materials Technology Laboratory - I</td>
+                <td>SCT 356-2</td>
+                <td>Material Characterization Techniques - II</td>
+            </tr>
+            <tr>
+                <td>SCT 346-2</td>
+                <td>Polymer Science and Technology - I</td>
+                <td>SCT 357-1</td>
+                <td>Materials Technology Laboratory - II</td>
+            </tr>
+            <tr>
+                <td>SCT 347-2</td>
+                <td>Structural Properties of Materials</td>
+                <td>SCT 358-1</td>
+                <td>Polymer Science and Technology - II</td>
+            </tr>
+            <tr>
+                <td>SCT 348-2</td>
+                <td>Surface and Colloidal Science</td>
+                <td>SCT 359-1</td>
+                <td>Seminar in Materials Science</td>
+            </tr>
+            <tr>
+                <td>SCT 377-2</td>
+                <td>Mathematical Methods and Complex Analysis</td>
+                <td>SCT 301-2</td>
+                <td>Materials Science Group Project</td>
+            </tr>
+            <tr>
+                <td>SCT 361-1</td>
+                <td>Environmental Science</td>
+                <td>SCT 302-2</td>
+                <td>Applied Economics and Financial Accounting</td>
+            </tr>
+            <tr>
+                <td>SCT 362-1</td>
+                <td>Soft Materials and Their Applications</td>
+                <td>SCT 303-2</td>
+                <td>Research Methodology and Scientific Writing</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>IIT 323-2</td>
+                <td>Human Resource Management</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>SCT 363-2</td>
+                <td>Wood and Wood based Product Development</td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
 
-                </tr>
-                <tr>
-                    <td>CST 381-2</td>
-                    <td>Computer Graphics</td>
-                    <td>CST 382-3</td>
-                    <td>Digital Image Processing</td>
-                </tr>
-                <tr>
-                    <td>CST 333-2</td>
-                    <td>Data and Network Security</td>
-                    <td>CST 364-2</td>
-                    <td>Systems Level Programming</td>
-                </tr>
-                <tr>
-                    <td>SCT 384-2</td>
-                    <td>Embedded Systems</td>
-                    <td>CST 395-2</td>
-                    <td>Research Methodology and Scientific Writing</td>
-                </tr>
-                <tr>
-                    <td>CST 344-2</td>
-                    <td>Management Information Systems</td>
-                    <td>CST 396-1</td>
-                    <td>Emerging Technologies in Computer Science and Informatics </td>
-                </tr>
-                <tr>
-                    <td>CST 345-2</td>
-                    <td>TMobile Application Development</td>
-                    <td>CST 334-2</td>
-                    <td>Mobile Computing</td>
-                </tr>
-                <tr>
-                    <td>ESD 311-1</td>
-                    <td>ECommunication Skills - II</td>
-                    <td>CST 351-2</td>
-                    <td>Parallel and Distributed Coumputing</td>
-                </tr>
-                <tr>
-                    <td>CST 315-2</td>
-                    <td>Mathematics For Computing</td>
-                    
-                </tr>
-            </table>
-        </div>
+<div class="subjet">
+    <div class="cst">
+        <h3>Fourth Year (400 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>SCT 441-1</td>
+                <td>Chemical Engineering Science</td>
+                <td>SCT 403-6</td>
+                <td>Industrial Training</td>
+            </tr>
+            <tr>
+                <td>SCT 442-2</td>
+                <td>Composites and Polymer Blends</td>
+                <td>SCT 404-6</td>
+                <td>Research Project</td>
+            </tr>
+            <tr>
+                <td>SCT 443-1</td>
+                <td>Materials Technology Laboratory - III</td>
+            </tr>
+            <tr>
+                <td>SCT 444-2</td>
+                <td>Metallurgy</td>
+            </tr>
+            <tr>
+                <td>SCT 445-2</td>
+                <td>Nano Materials and Nanotechnology</td>
+            </tr>
+            <tr>
+                <td>SCT 446-2</td>
+                <td>Product Design and Manufacturing Technology</td>
+            </tr>
+            <tr>
+                <td>IIT 446-2</td>
+                <td>Intellectual Property Rights, Legislations and<br>Commercialization</td>
+            </tr>
+            <tr>
+                <td>SCT 401-2</td>
+                <td>Business Management and Entrepreneurship</td>
+            </tr>
+            <tr>
+                <td>SCT 402-2</td>
+                <td>Quality Assurance and Control</td>
+            </tr>
+            <tr>
+                <td>SCT 461-1</td>
+                <td>Electrochemical Applications</td>
+            </tr>
+            <tr>
+                <td>SCT 462-1</td>
+                <td>Green Technology</td>
+            </tr>
+            <tr>
+                <td>SCT 463-1</td>
+                <td>Materials for Energy Applications</td>
+            </tr>
+        </table>
     </div>
-    <hr>
-    <div class="subjet">
-        <div class="sct1">
-            
-            <table>
-                <h3>Forth Year(400 Level)</h3>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>IIT 446-2</td>
-                    <td>Intellectual Property Rights, <br>Legislations and Commercialization</td>
-                    <td>CST 498-6</td>
-                    <td>Industrial Training</td>
-                </tr>
-                <tr>
-                    <td>CST 497-2</td>
-                    <td>Social, Ethical and Professional Issues in Computing</td>
-                    <td>CST 499-6</td>
-                    <td>Research Projects</td>
-                </tr>
-                <tr>
-                    <td>CST 429-2</td>
-                    <td>Semantic Web Technologies</td>
-                </tr>
-                <tr>
-                    <td>CST 453-2</td>
-                    <td>Cloud Computing</td>
-                </tr>
-                <tr>
-                    <td>CST 476-2</td>
-                    <td>Deep Learning</td>
-                </tr>
-                <tr>
-                    <td>CST 483-2</td>
-                    <td>Remote Sensing and Image Interpretation</td>
-                </tr>
-                <tr>
-                    <td>CST 473-2</td>
-                    <td>Bioinformatics</td>
-                </tr>
-                <tr>
-                    <td>CST 448-2</td>
-                    <td>Enterprise Resource Planning(ERP)</td>
-                </tr>
-                <tr>
-                    <td>CST 477-2</td>
-                    <td>Robotics</td>
-                </tr>
-                <tr>
-                    <td>CST 474-2</td>
-                    <td>Data Warehousing and Data Mining</td>
-                </tr>
-                <tr>
-                    <td>CST 475-2</td>
-                    <td>Digital Forensics</td>
-                </tr>
-                <tr>
-                    <td>CST 436-2</td>
-                    <td>System Administration and Maintenance</td>
-                </tr>
-                <tr>
-                    <td>CST 435-2</td>
-                    <td>Advanced Computer Networks</td>
-                </tr>
-                <tr>
-                    <td>IIT 449-2</td>
-                    <td>GIS For Business</td>
-                </tr>
-                <tr>
-                    <td>CST 437-2</td>
-                    <td>Internet Of Things</td>
-                </tr>
-            </table>
-        </div>
-    </div>
+</div>
+<hr>
+
      <div class="mrt">
         <div class="intro">
             <h2>Mineral Resources and Technology Degree Programme</h2>
         </div>
         <p class="p1">Mineral Resources and Technology degree programme (MRT) was launched in 2008 aligning with the UWU’s theme on value addition to the national resources base. It provides a firm scientific foundation upon which the technological knowhow in mineral value addition is built up. The degree programme has been designed in a manner that students acquire specialized knowledge in earth’s resources with special emphasis on their better utilization. The modern curriculum addresses both minerals and water as earth’s resources and features a unique course structure. Mineral Processing Technology and Water Science and Technology are the two specialization areas offered under the Mineral Resources and Technology degree programme in the third and fourth academic years.</p>
     </div>
-    <div class="subjet">
-        <div class="year1">
-            <h3>First Year (100 Level)</h3>
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 102-2</td>
-                    <td>Introduction to Computer Science</td>
-                    <td>CST 123-3</td>
-                    <td>Database Management Systems</td>
-                </tr>
-                <tr>
-                    <td>CST 121-3</td>
-                    <td>Structured Programming</td>
-                    <td>CST 112-2</td>
-                    <td>Calculus</td>
-                </tr>
-                <tr>
-                    <td>IIT 121-3</td>
-                    <td>Principles Of Management</td>
-                    <td>CST 124-2</td>
-                    <td>Object Oriented Programming</td>
-                </tr>
-                <tr>
-                    <td>CST 111-2</td>
-                    <td>Essential Mathematics</td>
-                    <td>IIT 131-3</td>
-                    <td>Fundamentals of Economics</td>
-
-                </tr>
-                <tr>
-                    <td>CST 122-2</td>
-                    <td>Web Programming</td>
-                    <td>ESD 141-2</td>
-                    <td>Quantitative Reasoning</td>
-                </tr>
-                <tr>
-                    <td>CST 131-2</td>
-                    <td>Fundamentals of Computer Networks</td>
-                    <td>ESD 111-1</td>
-                    <td>Communication Skills - I</td>
-                </tr>
-                <tr>
-                    <td>ESD 12-2</td>
-                    <td>English Language Level - I</td>
-                    <td>ESD 122-2</td>
-                    <td>English Language Level - II</td>
-                </tr>
-                <tr>
-                    <td>ESD 151-1</td>
-                    <td>Sinhala Language - I</td>
-                    <td>ESD 152-1</td>
-                    <td>Sinhala Language - II </td>
-                </tr>
-                <tr>
-                    <td>ESD 161</td>
-                    <td>Tamil Language - I</td>
-                    <td>ESD 162-1</td>
-                    <td>Tamil Language - II</td>
-                </tr>
-                <tr>
-                    <td>BGE 121-2</td>
-                    <td>Ethics and Law basics</td>
-                </tr>
-            </table>
-        </div>
-    </div>
-    <hr>
-       <div class="subjet">
-        <div class="year1">
-            <h3>Second Year (200 Level)</h3>
-            
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 241-3</td>
-                    <td>System Analysis and Design</td>
-                    <td>CST 262-2</td>
-                    <td>Operating Systems Concepts and Compiler Designs</td>
-                </tr>
-                <tr>
-                    <td>CST232-2</td>
-                    <td>Data Communication and Networking</td>
-                    <td>CST 243-3</td>
-                    <td>Rapid Application Development</td>
-                </tr>
-                <tr>
-                    <td>CST 242-3</td>
-                    <td>Software Engineering</td>
-                    <td>IIT 271-2</td>
-                    <td>Project - I</td>
-                </tr>
-                <tr>
-                    <td>ESD 221-2</td>
-                    <td>English Language Level - III</td>
-                    <td>IIT233-2</td>
-                    <td>Management Accountancy</td>
-
-                </tr>
-                <tr>
-                    <td>BGE 211-2</td>
-                    <td>Aesthetic Studies</td>
-                    <td>IIT 211-2</td>
-                    <td>Operational Research</td>
-                </tr>
-                <tr>
-                    <td>IIT 241-2</td>
-                    <td>Entrepreneurship</td>
-                    <td>CST 226-2</td>
-                    <td>Web Application Development</td>
-                </tr>
-                <tr>
-                    <td>ESD 12-2</td>
-                    <td>English Language Level - I</td>
-                    <td>ESD 122-2</td>
-                    <td>English Language Level - II</td>
-                </tr>
-                <tr>
-                    <td>CST 213-2</td>
-                    <td>	Discrete Mathematics</td>
-                    <td>IIT 223-2</td>
-                    <td>Information Technology Project Management</td>
-            </table>
-        </div>
-    </div>
-    <hr>
-    <!--IIT couse tika-->
-    <div class="subjet">
-        <div class="iit">
-            <h3>Third Year (300 Level)</h3>
-            <table>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>CST 328-2</td>
-                    <td>Advanced Programming Techniques</td>
-                    <td>CST 347-2</td>
-                    <td>Software Architecture & Design Patterns</td>
-                </tr>
-                <tr>
-                    <td>CST 371-2</td>
-                    <td>Human Computer Interaction</td>
-                    <td>CST 363-2</td>
-                    <td>Computer Systems Architecture</td>
-                </tr>
-                <tr>
-                    <td>CST 372-3</td>
-                    <td>Intelligent Systems</td>
-                    <td>CST 394-2</td>
-                    <td>Project - II</td>
-                </tr>
-                <tr>
-                    <td>CST 327-2</td>
-                    <td>Advanced Database Management Systems</td>
-                    <td>CST 346-2</td>
-                    <td>Software Quality Assurance</td>
-
-                </tr>
-                <tr>
-                    <td>CST 381-2</td>
-                    <td>Computer Graphics</td>
-                    <td>CST 382-3</td>
-                    <td>Digital Image Processing</td>
-                </tr>
-                <tr>
-                    <td>CST 333-2</td>
-                    <td>Data and Network Security</td>
-                    <td>CST 364-2</td>
-                    <td>Systems Level Programming</td>
-                </tr>
-                <tr>
-                    <td>SCT 384-2</td>
-                    <td>Embedded Systems</td>
-                    <td>CST 395-2</td>
-                    <td>Research Methodology and Scientific Writing</td>
-                </tr>
-                <tr>
-                    <td>CST 344-2</td>
-                    <td>Management Information Systems</td>
-                    <td>CST 396-1</td>
-                    <td>Emerging Technologies in Computer Science and Informatics </td>
-                </tr>
-                <tr>
-                    <td>CST 345-2</td>
-                    <td>TMobile Application Development</td>
-                    <td>CST 334-2</td>
-                    <td>Mobile Computing</td>
-                </tr>
-                <tr>
-                    <td>ESD 311-1</td>
-                    <td>ECommunication Skills - II</td>
-                    <td>CST 351-2</td>
-                    <td>Parallel and Distributed Coumputing</td>
-                </tr>
-                <tr>
-                    <td>CST 315-2</td>
-                    <td>Mathematics For Computing</td>
-                    
-                </tr>
-            </table>
-        </div>
-    </div>
-    <hr>
-    <!--CST couse tika-->
-    <div class="subjet">
-        <div class="year1">
-            
-            <table>
-                <h3>Forth Year(400 Level)</h3>
-                <tr>
-                    <th>First Semester</th>
-                    <th>Second Semester</th>
-                </tr>
-                <tr>
-                    <th>Coures Code</th>
-                    <th>Course Title</th>
-                    <th>Coures Code&emsp;</th>
-                    <th>Course Title</th>
-                </tr>
-                <tr>
-                    <td>IIT 446-2</td>
-                    <td>Intellectual Property Rights, <br>Legislations and Commercialization</td>
-                    <td>CST 498-6</td>
-                    <td>Industrial Training</td>
-                </tr>
-                <tr>
-                    <td>CST 497-2</td>
-                    <td>Social, Ethical and Professional Issues in Computing</td>
-                    <td>CST 499-6</td>
-                    <td>Research Projects</td>
-                </tr>
-                <tr>
-                    <td>CST 429-2</td>
-                    <td>Semantic Web Technologies</td>
-                </tr>
-                <tr>
-                    <td>CST 453-2</td>
-                    <td>Cloud Computing</td>
-                </tr>
-                <tr>
-                    <td>CST 476-2</td>
-                    <td>Deep Learning</td>
-                </tr>
-                <tr>
-                    <td>CST 483-2</td>
-                    <td>Remote Sensing and Image Interpretation</td>
-                </tr>
-                <tr>
-                    <td>CST 473-2</td>
-                    <td>Bioinformatics</td>
-                </tr>
-                <tr>
-                    <td>CST 448-2</td>
-                    <td>Enterprise Resource Planning(ERP)</td>
-                </tr>
-                <tr>
-                    <td>CST 477-2</td>
-                    <td>Robotics</td>
-                </tr>
-                <tr>
-                    <td>CST 474-2</td>
-                    <td>Data Warehousing and Data Mining</td>
-                </tr>
-                <tr>
-                    <td>CST 475-2</td>
-                    <td>Digital Forensics</td>
-                </tr>
-                <tr>
-                    <td>CST 436-2</td>
-                    <td>System Administration and Maintenance</td>
-                </tr>
-                <tr>
-                    <td>CST 435-2</td>
-                    <td>Advanced Computer Networks</td>
-                </tr>
-                <tr>
-                    <td>IIT 449-2</td>
-                    <td>GIS For Business</td>
-                </tr>
-                <tr>
-                    <td>CST 437-2</td>
-                    <td>Internet Of Things</td>
-                </tr>
-            </table>
-        </div>
-    </div>
     
+<div class="subjet">
+    <div class="cst">
+        <h3>First Year (100 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>ESD 121-2</td>
+                <td>English Language Level- I</td>
+                <td>ESD 122-2</td>
+                <td>English Language Level - II</td>
+            </tr>
+            <tr>
+                <td>ESD 151-1</td>
+                <td>Sinhala Language - I (non-GPA)</td>
+                <td>ESD 152-1</td>
+                <td>Sinhala Language - II(non-GPA)</td>
+            </tr>
+            <tr>
+                <td>ESD 161-1</td>
+                <td>Tamil Language - I (non-GPA)</td>
+                <td>ESD 162-1</td>
+                <td>Tamil Language - II(non-GPA)</td>
+            </tr>
+            <tr>
+                <td>ESD 103-2</td>
+                <td>Information Technology</td>
+                <td>ESD 111-1</td>
+                <td>Communication Skills - I</td>
+            </tr>
+            <tr>
+                <td>BGE 121-2</td>
+                <td>Ethics and Law Basics</td>
+                <td>ESD 141-2</td>
+                <td>Quantitative Reasoning</td>
+            </tr>
+            <tr>
+                <td>SCT 101-1</td>
+                <td>Essential Mathematics</td>
+                <td>SCT 102-2</td>
+                <td>Calculus</td>
+            </tr>
+            <tr>
+                <td>SCT 121-1</td>
+                <td>Introductory Biology</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>SCT 131-2</td>
+                <td>General Chemistry</td>
+                <td>SCT 132-2</td>
+                <td>Inorganic Chemistry</td>
+            </tr>
+            <tr>
+                <td>SCT 141-1</td>
+                <td>Engineering Drawings</td>
+                <td>SCT 152-2</td>
+                <td>Properties of Matter</td>
+            </tr>
+            <tr>
+                <td>SCT 151-2</td>
+                <td>Mechanics, Waves, and Vibrations</td>
+                <td>MRT 161-3</td>
+                <td>Mineralogy and Petrology - I</td>
+            </tr>
+            <tr>
+                <td>MRT 151-3</td>
+                <td>Earth Materials and Processes</td>
+                <td>MRT 162-1</td>
+                <td>Water Resources - II</td>
+            </tr>
+            <tr>
+                <td>MRT 152-1</td>
+                <td>Water Resources - I</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
+
+<div class="subjet">
+    <div class="cst">
+        <h3>Second Year (200 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>ESD 221-2</td>
+                <td>English Language Level- III</td>
+                <td>BGE 213-1</td>
+                <td>History</td>
+            </tr>
+            <tr>
+                <td>BGE 211-2</td>
+                <td>Aesthetic Studies</td>
+                <td>BGE 214-1</td>
+                <td>Geography</td>
+            </tr>
+            <tr>
+                <td>SCT 201-1</td>
+                <td>Abstract Algebra</td>
+                <td>SCT 202-3</td>
+                <td>Differential Equations and Applications</td>
+            </tr>
+            <tr>
+                <td>SCT 211-2</td>
+                <td>Statistical Methods</td>
+                <td>SCT 232-2</td>
+                <td>Organic Chemistry</td>
+            </tr>
+            <tr>
+                <td>SCT 231-2</td>
+                <td>Physical Chemistry</td>
+                <td>SCT 242-2</td>
+                <td>Engineering Thermodynamics</td>
+            </tr>
+            <tr>
+                <td>SCT 251-2</td>
+                <td>Electricity and Magnetism</td>
+                <td>SCT 253-1</td>
+                <td>Electronics</td>
+            </tr>
+            <tr>
+                <td>SCT 252-1</td>
+                <td>Optics</td>
+                <td>SCT 212-1</td>
+                <td>Operational Research</td>
+            </tr>
+            <tr>
+                <td>MRT 251-3</td>
+                <td>Mineralogy and Petrology - II</td>
+                <td>MRT 252-2</td>
+                <td>Structural Geology</td>
+            </tr>
+            <tr>
+                <td>MRT 253-2</td>
+                <td>Principles of Hydrogeology</td>
+                <td>MRT 254-2</td>
+                <td>Applied Geochemistry</td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
+<div class="subjet">
+    <div class="cst">
+        <h3>Third Year (300 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>ESD 311-1</td>
+                <td>Communication Skills - II</td>
+                <td>MRT 365-3</td>
+                <td>Remote Sensing and Geospatial Technology</td>
+            </tr>
+            <tr>
+                <td>MRT 362-2</td>
+                <td>Analytical Techniques and Instrumentation - I</td>
+                <td>MRT 381-2</td>
+                <td>Water Safety Plan</td>
+            </tr>
+            <tr>
+                <td>MRT 371-3</td>
+                <td>Water Chemistry</td>
+                <td>MRT 361-2</td>
+                <td>Research Methodology and Scientific Writing</td>
+            </tr>
+            <tr>
+                <td>MRT 372-1</td>
+                <td>Water Chemistry Laboratory - I</td>
+                <td>MRT 351-3</td>
+                <td>Applied Geophysics</td>
+            </tr>
+            <tr>
+                <td>MRT 373-2</td>
+                <td>Hydrology</td>
+                <td>MRT 383-1</td>
+                <td>Water Treatment Laboratory</td>
+            </tr>
+            <tr>
+                <td>MRT 374-3</td>
+                <td>Fluid Mechanics and Hydraulics</td>
+                <td>MRT 384-2</td>
+                <td>Water Supply Engineering</td>
+            </tr>
+            <tr>
+                <td>MRT 376-2</td>
+                <td>Aquatic Microbiology</td>
+                <td>MRT 386-3</td>
+                <td>Groundwater Flow Modelling</td>
+            </tr>
+            <tr>
+                <td>MRT 377-2</td>
+                <td>Oceanography</td>
+                <td>MRT 385-2</td>
+                <td>Wastewater Treatment and Reuse - I</td>
+            </tr>
+            <tr>
+                <td>MRT 378-2</td>
+                <td>Advanced Hydrogeology</td>
+                <td>MRT 327-2</td>
+                <td>Petroleum Exploration and Extraction</td>
+            </tr>
+            <tr>
+                <td>MRT 382-3</td>
+                <td>Water Treatment Methods</td>
+                <td>MRT 364-1</td>
+                <td>Computer Aided Drawing and Designing</td>
+            </tr>
+            <tr>
+                <td>MRT 316-3</td>
+                <td>Engineering Geology</td>
+                <td>MRT 392-2</td>
+                <td>Project Management</td>
+            </tr>
+            <tr>
+                <td>MRT 352-2</td>
+                <td>Surveying and Levelling</td>
+                <td>IIT 323-2</td>
+                <td>Human Resource Managements and Industrial Relations</td>
+            </tr>
+            <tr>
+                <td>MRT 353-1</td>
+                <td>Engineering Workshop Technology</td>
+                <td>SCT 302-2</td>
+                <td>Applied Economics and Financial Accounting</td>
+            </tr>
+            <tr>
+                <td>MRT 355-2</td>
+                <td>Soil Physics</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>MRT 366-1</td>
+                <td>Computer Programming</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
+
+<div class="subjet">
+    <div class="cst">
+        <h3>Fourth Year (400 Level)</h3>
+        <table>
+            <tr>
+                <th>First Semester</th>
+                <th>Second Semester</th>
+            </tr>
+            <tr>
+                <th>Coures Code</th>
+                <th>Course Title</th>
+                <th>Coures Code&emsp;</th>
+                <th>Course Title</th>
+            </tr>
+            <tr>
+                <td>MRT 451-2</td>
+                <td>Environment and Industry Regulations</td>
+                <td>MRT 461-6</td>
+                <td>Directed Research Project</td>
+            </tr>
+            <tr>
+                <td>MRT 463-2</td>
+                <td>Analytical Techniques and Instrumentation - II</td>
+                <td>MRT 462-6</td>
+                <td>Industrial Training (Non-GPA)</td>
+            </tr>
+            <tr>
+                <td>MRT 471-3</td>
+                <td>Advanced Water Chemistry</td>
+            </tr>
+            <tr>
+                <td>MRT 472-1</td>
+                <td>Water Chemistry Laboratory - II</td>
+            </tr>
+            <tr>
+                <td>MRT 473-2</td>
+                <td>Wastewater Treatment and Reuse - II</td>
+            </tr>
+            <tr>
+                <td>MRT 474-1</td>
+                <td>Nanotechnology for Water Treatment</td>
+            </tr>
+            <tr>
+                <td>MRT 475-2</td>
+                <td>Bottled Water Technology</td>
+            </tr>
+            <tr>
+                <td>MRT 476-3</td>
+                <td>Solute Transport and Reactive Fluid Flow Modelling</td>
+            </tr>
+            <tr>
+                <td>MRT 478-2</td>
+                <td>Water Wells and Pumps</td>
+            </tr>
+            <tr>
+                <td>MRT 453-2</td>
+                <td>Pollution Control and Remediation</td>
+            </tr>
+            <tr>
+                <td>MRT 454-2</td>
+                <td>Quantity Surveying</td>
+            </tr>
+            <tr>
+                <td>IIT 446-2</td>
+                <td>Intellectual Property Rights, Legislations and Commercialization</td>
+            </tr>
+            <tr>
+                <td>SCT 401-2</td>
+                <td>Business Management and Entrepreneurship</td>
+            </tr>
+            <tr>
+                <td>SCT 402-2</td>
+                <td>Quality Assurance and Control</td>
+            </tr>
+        </table>
+    </div>
+</div>
+<hr>
